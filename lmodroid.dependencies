@@ -1,0 +1,6 @@
+[
+  {
+    "repository": "LMODroid-Devices/device_samsung_a21s-common",
+    "target_path": "device/samsung/a21s-common"
+  }
+]

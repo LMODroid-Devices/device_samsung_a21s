@@ -28,11 +28,11 @@ TARGET_SCREEN_HEIGHT := 1600
 TARGET_SCREEN_WIDTH := 720
 
 ## Inherit some common Lineage stuff
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+$(call inherit-product, vendor/lmodroid/config/common_full_phone.mk)
 
 ## Device identifier, this must come after all inclusions
 PRODUCT_DEVICE := a21s
-PRODUCT_NAME := lineage_a21s
+PRODUCT_NAME := lmodroid_a21s
 PRODUCT_BRAND := samsung
 PRODUCT_MODEL := SM-A217X
 PRODUCT_MANUFACTURER := samsung
